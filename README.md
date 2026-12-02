@@ -1,6 +1,6 @@
 ## Hey, I'm Hugo 👋
 
-Software Developer from Hong Kong | City University of Hong Kong
+Software Developer from Hong Kong
 
 ### Contribution Stats
 
